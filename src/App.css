@@ -1,0 +1,36 @@
+.app {
+  max-width: 20rem;
+  margin: 4rem auto;
+  text-align: center;
+  font-family: system-ui, sans-serif;
+}
+
+.mode {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #888;
+}
+
+.clock {
+  font-size: 5rem;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums; /* digits don't jitter as they change */
+  margin: 0.5rem 0 1.5rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.controls button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.sessions {
+  margin-top: 1.5rem;
+  color: #666;
+}
