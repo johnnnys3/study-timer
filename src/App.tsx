@@ -13,7 +13,7 @@ function App() {
   // STEP 1 — format `seconds` as "MM:SS".
   // TODO: return a string like "25:00" / "04:09".
   
-  function formatTime(totalSeconds) {
+  function formatTime(totalSeconds: number) {
     const minutes = String(Math.floor(totalSeconds / 60)).padStart(2, '0');
     const remainingSeconds = String(totalSeconds % 60).padStart(2, '0');
 
