@@ -37,11 +37,20 @@ npm run build    # production build
 npm run lint     # lint the codebase
 ```
 
+## Project Structure
+
+```text
+study-timer/
+├── src/
+│   ├── App.tsx
+│   └── main.tsx
+├── index.html
+└── README.md
+```
+
 ## Contributing
 
-1. Fork the repo
-2. Create a feature branch (`git checkout -b feature/your-feature`)
-3. Commit your changes and open a pull request
+Contributions are welcome. Fork the repository, create a feature branch, and open a pull request describing your changes.
 
 ## License
 
