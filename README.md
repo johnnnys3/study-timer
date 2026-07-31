@@ -1,16 +1,48 @@
-# React + Vite
+# Study Timer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![License](https://img.shields.io/badge/license-unspecified-lightgrey)
 
-Currently, two official plugins are available:
+A Pomodoro-style focus timer built with React and TypeScript. Alternates between 25-minute focus sessions and 5-minute breaks, and tracks completed sessions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- 25-minute focus / 5-minute break cycle
+- Start, pause, and reset controls
+- Completed-session counter
+- Automatic mode switch when the clock hits zero
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+- React 19
+- TypeScript
+- Vite
+- Oxlint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Installation
+
+```bash
+git clone https://github.com/johnnnys3/study-timer.git
+cd study-timer
+npm install
+```
+
+## Usage
+
+```bash
+npm run dev      # start local dev server
+npm run build    # production build
+npm run lint     # lint the codebase
+```
+
+## Contributing
+
+1. Fork the repo
+2. Create a feature branch (`git checkout -b feature/your-feature`)
+3. Commit your changes and open a pull request
+
+## License
+
+No license specified.
