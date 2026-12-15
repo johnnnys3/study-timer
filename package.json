@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "dev:record": "bash scripts/rec.sh start coding && vite; bash scripts/rec.sh stop",
+    "dev:record": "bash scripts/dev-record.sh",
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
