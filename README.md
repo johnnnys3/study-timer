@@ -3,7 +3,6 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
-![License](https://img.shields.io/badge/license-unspecified-lightgrey)
 
 A Pomodoro-style focus timer built with React and TypeScript. Alternates between 25-minute focus sessions and 5-minute breaks, and tracks completed sessions.
 
@@ -50,8 +49,4 @@ study-timer/
 
 ## Contributing
 
-Contributions are welcome. Fork the repository, create a feature branch, and open a pull request describing your changes.
-
-## License
-
-No license specified.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the branching, commit and pull request workflow.
