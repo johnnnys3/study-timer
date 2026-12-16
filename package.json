@@ -1,12 +1,11 @@
 {
-  "name": "scaffold",
+  "name": "study-timer",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "predev": "bash scripts/rec.sh start coding",
     "dev": "vite",
-    "postdev": "bash scripts/rec.sh stop",
+    "dev:record": "bash scripts/dev-record.sh",
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
